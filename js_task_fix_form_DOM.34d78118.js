@@ -1,0 +1,2 @@
+"use strict";var allInputs=document.querySelectorAll("form input");function capitalize(e){return e.charAt(0).toUpperCase()+e.slice(1)}allInputs.forEach(function(e){var t=document.createElement("label");t.classList.add("class"),t.classList.add("field-label"),t.setAttribute("for",e.id),t.textContent=capitalize(e.name),e.placeholder=capitalize(e.name),e.parentElement.append(t)});
+//# sourceMappingURL=js_task_fix_form_DOM.34d78118.js.map
